@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-29T23:57:14+00:00",
-  "meals": 2345,
-  "restaurants": 172,
+  "updatedAt": "2026-11-30T07:53:55+00:00",
+  "meals": 2458,
+  "restaurants": 171,
   "areas": [
     "Dubai: downtown-burj-khalifa",
     "Dubai: jumeirah-lakes-towers-jlt",
@@ -22,16 +22,18 @@
     "Sharjah: al-nahda"
   ],
   "cities": {
-    "Dubai": 1057,
-    "Abu Dhabi": 1048,
-    "Sharjah": 240
+    "Dubai": 1080,
+    "Abu Dhabi": 1063,
+    "Sharjah": 315
   },
   "providers": {
-    "TALABAT": 2345,
+    "TALABAT": 2458,
     "KEETA": 0
   },
-  "errors": [],
-  "deliverooMatches": 117,
-  "discountedMeals": 996,
+  "errors": [
+    "https://www.talabat.com/uae/restaurant/774223/b60-burgers-al-rigga?aid=1204: HTTPSConnectionPool(host='www.talabat.com', port=443): Read timed out. (read timeout=30)"
+  ],
+  "deliverooMatches": 106,
+  "discountedMeals": 1044,
   "restaurantsWithOffers": 0
 }
