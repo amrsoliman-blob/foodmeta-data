@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-11T14:51:45+00:00",
-  "meals": 3181,
-  "restaurants": 217,
+  "updatedAt": "2026-12-12T07:35:45+00:00",
+  "meals": 3173,
+  "restaurants": 224,
   "areas": [
     "Dubai: downtown-burj-khalifa",
     "Dubai: jumeirah-lakes-towers-jlt",
@@ -22,16 +22,18 @@
     "Sharjah: al-nahda"
   ],
   "cities": {
-    "Dubai": 1415,
-    "Abu Dhabi": 1390,
-    "Sharjah": 376
+    "Dubai": 1422,
+    "Abu Dhabi": 1378,
+    "Sharjah": 373
   },
   "providers": {
-    "TALABAT": 3181,
+    "TALABAT": 3173,
     "KEETA": 0
   },
-  "errors": [],
-  "deliverooMatches": 123,
-  "discountedMeals": 1110,
+  "errors": [
+    "https://www.talabat.com/uae/restaurant/787919/food-land-supermarket-business-bay?aid=1252: HTTP 403"
+  ],
+  "deliverooMatches": 126,
+  "discountedMeals": 1008,
   "restaurantsWithOffers": 0
 }
