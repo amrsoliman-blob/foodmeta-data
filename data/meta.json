@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T17:37:49+00:00",
-  "meals": 3373,
+  "updatedAt": "2026-12-19T07:43:16+00:00",
+  "meals": 3289,
   "restaurants": 229,
   "areas": [
     "Dubai: downtown-burj-khalifa",
@@ -22,16 +22,18 @@
     "Sharjah: al-nahda"
   ],
   "cities": {
-    "Dubai": 1515,
-    "Abu Dhabi": 1498,
-    "Sharjah": 360
+    "Dubai": 1510,
+    "Abu Dhabi": 1389,
+    "Sharjah": 390
   },
   "providers": {
-    "TALABAT": 3373,
+    "TALABAT": 3289,
     "KEETA": 0
   },
-  "errors": [],
-  "deliverooMatches": 136,
-  "discountedMeals": 1234,
+  "errors": [
+    "https://www.talabat.com/uae/restaurant/656906/viva-supermarket-dubai-marina-kg-tower?aid=1308: HTTP 403"
+  ],
+  "deliverooMatches": 127,
+  "discountedMeals": 1212,
   "restaurantsWithOffers": 0
 }
