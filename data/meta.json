@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-20T11:57:14+00:00",
-  "meals": 3217,
-  "restaurants": 228,
+  "updatedAt": "2026-12-20T17:09:30+00:00",
+  "meals": 3282,
+  "restaurants": 224,
   "areas": [
     "Dubai: downtown-burj-khalifa",
     "Dubai: jumeirah-lakes-towers-jlt",
@@ -22,18 +22,16 @@
     "Sharjah: al-nahda"
   ],
   "cities": {
-    "Dubai": 1533,
-    "Abu Dhabi": 1295,
-    "Sharjah": 389
+    "Dubai": 1538,
+    "Abu Dhabi": 1389,
+    "Sharjah": 355
   },
   "providers": {
-    "TALABAT": 3217,
+    "TALABAT": 3282,
     "KEETA": 0
   },
-  "errors": [
-    "https://www.talabat.com/uae/restaurant/1120099/go-mins-reem-island?aid=1492: HTTP 403"
-  ],
-  "deliverooMatches": 132,
-  "discountedMeals": 1201,
+  "errors": [],
+  "deliverooMatches": 139,
+  "discountedMeals": 1154,
   "restaurantsWithOffers": 0
 }
