@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-22T00:22:19+00:00",
-  "meals": 2989,
-  "restaurants": 203,
+  "updatedAt": "2026-12-22T07:28:44+00:00",
+  "meals": 3296,
+  "restaurants": 230,
   "areas": [
     "Dubai: downtown-burj-khalifa",
     "Dubai: jumeirah-lakes-towers-jlt",
@@ -22,16 +22,18 @@
     "Sharjah: al-nahda"
   ],
   "cities": {
-    "Dubai": 1369,
-    "Abu Dhabi": 1245,
-    "Sharjah": 375
+    "Dubai": 1583,
+    "Abu Dhabi": 1331,
+    "Sharjah": 382
   },
   "providers": {
-    "TALABAT": 2989,
+    "TALABAT": 3296,
     "KEETA": 0
   },
-  "errors": [],
-  "deliverooMatches": 136,
-  "discountedMeals": 958,
+  "errors": [
+    "https://www.talabat.com/uae/restaurant/662094/abu-khalil-grocery?aid=1484: HTTP 403"
+  ],
+  "deliverooMatches": 135,
+  "discountedMeals": 1013,
   "restaurantsWithOffers": 0
 }
