@@ -1,82 +1,137 @@
 {
- "100% Japan|1310": [
-  "https://deliveroo.ae/menu/dubai/jumeirah-village-circle/100-japan-hessa"
- ],
  "ALBAIK, Al Majaz 1|1531": [
   "https://deliveroo.ae/menu/sharjah/al-nasserya/albaik-shawarma-cafeteria"
  ],
  "ALBAIK|1540": [
   "https://deliveroo.ae/menu/sharjah/al-nasserya/albaik-shawarma-cafeteria"
  ],
- "Al Boom Traditional Restaurant|1174": [
-  "https://deliveroo.ae/menu/dubai/al-barsha-3/al-boom-traditional-restaurant-barsha"
+ "ALMATY KAZ RESTAURANT - L.L.C|1492": [
+  "https://deliveroo.ae/menu/abu-dhabi/al-wahdah/almaty-kaz-restaurant"
  ],
- "Al Fanar Restaurant & Cafe, Yas Island|1498": [
-  "https://deliveroo.ae/menu/abu-dhabi/yas-island/al-fanar-restaurant-and-cafe-yas-mall"
+ "Al Mashawi Al Halabya|1258": [
+  "https://deliveroo.ae/menu/dubai/garhoud/al-mashawi-al-halabya-garhoud",
+  "https://deliveroo.ae/menu/dubai/al-barsha-1/al-mashawi-al-halabya-barsha"
  ],
- "Al Tumair Restaurant|1484": [
-  "https://deliveroo.ae/menu/abu-dhabi/al-maqta/al-tumair-restaurant"
+ "Al Sawsan Flowers|1252": [
+  "https://deliveroo.ae/menu/dubai/healthcare-city/al-sawsan-flowers"
  ],
- "Avobar|1498": [
-  "https://deliveroo.ae/menu/abu-dhabi/yas-island/avobar-restaurant",
-  "https://deliveroo.ae/menu/abu-dhabi/al-reem-island/avobar-al-reem-island"
+ "B60 burgers|1187": [
+  "https://deliveroo.ae/menu/dubai/al-warqaa/b60-burgers-al-warqa",
+  "https://deliveroo.ae/menu/dubai/deira/b60-burgers-deira",
+  "https://deliveroo.ae/menu/dubai/healthcare-city/b60-burgers-oud-mehta"
  ],
- "B60 burgers|1540": [
+ "B60 burgers|1531": [
   "https://deliveroo.ae/menu/sharjah/al-bu-daniq/b60-burgers-abu-shagara",
   "https://deliveroo.ae/menu/sharjah/muwailih-food/b60-burgers-muwailah"
  ],
- "Baba Ghanouj Restaurant|1531": [
-  "https://deliveroo.ae/menu/sharjah/al-majaz-3/baba-ghanouj-restaurant-sharjah",
-  "https://deliveroo.ae/menu/sharjah/muwailih-food/baba-ghanouj-restaurant-muwailah"
+ "Balkan Grill And Burgers|1272": [
+  "https://deliveroo.ae/menu/dubai/jbr/balkan-grills-and-burgers",
+  "https://deliveroo.ae/menu/dubai/south-barsha-arjan/balkan-grills-and-burgers-arjan",
+  "https://deliveroo.ae/menu/dubai/silicon-oasis/balkan-grill-and-burgers-dso"
  ],
- "Baskin Robbins, Adnoc Corniche, Al Khubeirah|1441": [
-  "https://deliveroo.ae/menu/abu-dhabi/al-manhal/baskin-robbins-khalidiyah-mall",
+ "Barbeque Nation, Al Barsha 2|1174": [
+  "https://deliveroo.ae/menu/dubai/al-barsha-2/barbeque-nation-al-barsha",
+  "https://deliveroo.ae/menu/dubai/deira/barbeque-nation-al-ghurair",
+  "https://deliveroo.ae/menu/dubai/silicon-oasis/barbeque-nation-dso"
+ ],
+ "Barbeque Nation, Halwan - Sharjah Central, Halwan Suburb|1540": [
+  "https://deliveroo.ae/menu/sharjah/sharjah-nahda-park/barbeque-nation-sahara-centre",
+  "https://deliveroo.ae/menu/sharjah/al-samnan/barbeque-nation-sharjah-central"
+ ],
+ "Barbeque Nation, Mussafah Industrial City|1484": [
+  "https://deliveroo.ae/menu/abu-dhabi/dalma-mall/barbeque-nation-dalma-mall",
+  "https://deliveroo.ae/menu/abu-dhabi/al-wahdah/barbeque-nation-al-wahda-mall"
+ ],
+ "Baskin Robbins, Shahama, New Shahama|6816": [
   "https://deliveroo.ae/menu/abu-dhabi/bawabat-al-sharq/baskin-robbins-mafraq",
-  "https://deliveroo.ae/menu/abu-dhabi/al-shahama/baskin-robbins-alshamam"
+  "https://deliveroo.ae/menu/abu-dhabi/al-shahama/baskin-robbins-alshamam",
+  "https://deliveroo.ae/menu/abu-dhabi/al-zahiyah/baskin-robbins-navy-gate"
  ],
- "Bayside Burger Co|1498": [
-  "https://deliveroo.ae/menu/abu-dhabi/yas-island/bayside-burger-co-yas-island"
+ "Biryani Pot - Savour The Heritage, Dubai Media City|1272": [
+  "https://deliveroo.ae/menu/dubai/internet-city-2/biryani-pot-marina-3",
+  "https://deliveroo.ae/menu/dubai/silicon-oasis/biryani-pot-dubai-silicon-oasis",
+  "https://deliveroo.ae/menu/dubai/downtown-canal/biryani-pot"
  ],
- "Behrouz Biryani|1484": [
-  "https://deliveroo.ae/menu/abu-dhabi/khalifa-forsan/behrouz-biryani-khalifa-city",
-  "https://deliveroo.ae/menu/abu-dhabi/al-zahraa/behrouz-biryani-muroor",
-  "https://deliveroo.ae/menu/abu-dhabi/al-reem-island/behrouz-biryani-reem-island"
+ "Bombay Borough|1252": [
+  "https://deliveroo.ae/menu/dubai/difc/bombay-borough-difc"
  ],
- "Biryani Pot - Modern Indian Cuisine, Reem Island Kitchen Park, Reem Island|1492": [
-  "https://deliveroo.ae/menu/abu-dhabi/al-reem-island/biryani-pot-reem-island-kitchen-park",
-  "https://deliveroo.ae/menu/abu-dhabi/khalifa-forsan/biryani-pot-forsan-mall",
-  "https://deliveroo.ae/menu/abu-dhabi/al-nahyan/biryani-pot-abu-dhabi"
+ "Bosporus|1258": [
+  "https://deliveroo.ae/menu/dubai/downtown-dubai-mall/bosporus-gourmet-dubai",
+  "https://deliveroo.ae/menu/dubai/downtown-dubai-mall/bosporus-the-dubai-mall",
+  "https://deliveroo.ae/menu/dubai/mirdif/bosporus-mirdiff"
  ],
- "Biryani Pot - Savour The Heritage, Al Bahya|6816": [
-  "https://deliveroo.ae/menu/abu-dhabi/al-nahyan/biryani-pot-abu-dhabi",
-  "https://deliveroo.ae/menu/abu-dhabi/bawabat-al-sharq/biryani-pot-biryani-pot-baniyas",
-  "https://deliveroo.ae/menu/abu-dhabi/al-reem-island/biryani-pot-reem-island-kitchen-park"
+ "Bosporus|1498": [
+  "https://deliveroo.ae/menu/abu-dhabi/yas-island/bosporus-yas-mall"
  ],
- "Bowl Theory|1187": [
-  "https://deliveroo.ae/menu/dubai/dubai-business-bay/bowl-theory-business-bay"
+ "Bubbly Boba|1204": [
+  "https://deliveroo.ae/menu/dubai/al-nahda-2/bubbly-boba-al-nahda",
+  "https://deliveroo.ae/menu/dubai/al-quoz-3/bubbly-boba-al-quoz",
+  "https://deliveroo.ae/menu/dubai/karama/bubbly-boba-mankhool"
  ],
- "Chick N Crunch|1484": [
-  "https://deliveroo.ae/menu/abu-dhabi/khalifa-city/chick-n-crunch-khalifa-city",
-  "https://deliveroo.ae/menu/abu-dhabi/mussafah-community/chick-n-crunch-mbz",
-  "https://deliveroo.ae/menu/abu-dhabi/al-shahama/chick-n-crunch-shahama"
+ "Burger and Fries|1498": [
+  "https://deliveroo.ae/menu/abu-dhabi/mussafah-community/burger-and-fries-mbz",
+  "https://deliveroo.ae/menu/abu-dhabi/al-shahama/burger-and-fries-shahama",
+  "https://deliveroo.ae/menu/abu-dhabi/new-al-falah/burger-and-fries-al-falah"
  ],
- "Chicken House|1174": [
-  "https://deliveroo.ae/menu/dubai/jumeirah-village-circle/chicken-house-jvc"
+ "Burgerz|1498": [
+  "https://deliveroo.ae/menu/abu-dhabi/yas-island/burgerz-yas-mall-1"
+ ],
+ "Burro Blanco|1492": [
+  "https://deliveroo.ae/menu/abu-dhabi/saadiyat/burro-blanco-saadiyat",
+  "https://deliveroo.ae/menu/abu-dhabi/masdar-city/burro-blanco-masdar-city",
+  "https://deliveroo.ae/menu/abu-dhabi/khalifa-park/burro-blanco-al-muntazah"
+ ],
+ "Caliburger, Al Safarrat|6816": [
+  "https://deliveroo.ae/menu/abu-dhabi/al-seef-village/caliburger-village-mall"
+ ],
+ "Cento Gelato|1252": [
+  "https://deliveroo.ae/menu/dubai/umm-suqeim-3/cento-gelato-ripe-market",
+  "https://deliveroo.ae/menu/dubai/the-palm/cento-gelato-nadd-al-hamar"
+ ],
+ "Chicken Man|1531": [
+  "https://deliveroo.ae/menu/sharjah/muwailih-food/chicken-man-al-jada"
+ ],
+ "Chicken Tikka Inn, Al Barsha 1|1174": [
+  "https://deliveroo.ae/menu/dubai/al-barsha-1/chicken-tikka-inn-al-barsha",
+  "https://deliveroo.ae/menu/dubai/al-qusais/chicken-tikka-inn-aqs",
+  "https://deliveroo.ae/menu/dubai/mirdif/chicken-tikka-inn-mirdif"
+ ],
+ "Chicken Tikka, Bank Street - Bur Dubai|1187": [
+  "https://deliveroo.ae/menu/dubai/karama/chicken-tikka-inn-mankhool",
+  "https://deliveroo.ae/menu/dubai/al-qusais/chicken-tikka-inn-aqs",
+  "https://deliveroo.ae/menu/dubai/al-barsha-1/chicken-tikka-inn-al-barsha"
  ],
  "Chin Chin - Chinese, Asian & Noodles|1484": [
   "https://deliveroo.ae/menu/abu-dhabi/al-safeer/chin-chin-khalifa-city-2",
   "https://deliveroo.ae/menu/abu-dhabi/al-nahyan/chin-chin-al-zahiyah",
   "https://deliveroo.ae/menu/abu-dhabi/bawabat-al-sharq/chin-chin-baniyas-abu-dhabi"
  ],
+ "Chipotle|1484": [
+  "https://deliveroo.ae/menu/abu-dhabi/yas-island/chipotle-yas-mall",
+  "https://deliveroo.ae/menu/abu-dhabi/abu-dhabi-polytechnic/chipotle-my-town-center"
+ ],
+ "Combo Al Arab|1496": [
+  "https://deliveroo.ae/menu/abu-dhabi/al-etihad/combo-al-arab",
+  "https://deliveroo.ae/menu/abu-dhabi/al-shahama/combo-al-arab-shahama"
+ ],
  "Combo Al Arab|6816": [
   "https://deliveroo.ae/menu/abu-dhabi/al-etihad/combo-al-arab",
   "https://deliveroo.ae/menu/abu-dhabi/al-shahama/combo-al-arab-shahama"
  ],
- "Delhi Darbar|1310": [
-  "https://deliveroo.ae/menu/dubai/karama/delhi-darbar-restaurants",
-  "https://deliveroo.ae/menu/dubai/al-barsha-1/delhi-darbar-barsha"
+ "Coop Express|1258": [
+  "https://deliveroo.ae/menu/dubai/district-one/coop-express-restaurant"
  ],
- "Domino's Pizza|1204": [
+ "Cupbop|1310": [
+  "https://deliveroo.ae/menu/dubai/jbr/cupbop-jbr",
+  "https://deliveroo.ae/menu/dubai/ibn-battuta/cupbop-ibn-battuta-mall",
+  "https://deliveroo.ae/menu/dubai/deira-city-centre/cupbop-deira-city-center"
+ ],
+ "Diet Lab Restaurant|6816": [
+  "https://deliveroo.ae/menu/abu-dhabi/al-rahbah/diet-lab-shahama",
+  "https://deliveroo.ae/menu/abu-dhabi/al-shamkha/diet-lab-al-shamkha",
+  "https://deliveroo.ae/menu/abu-dhabi/al-safeer/diet-lab-khalifa-city"
+ ],
+ "Domino's Pizza|1252": [
   "https://deliveroo.ae/menu/dubai/impz/dominos-pizza-production-city"
  ],
  "Dunkin|1492": [
@@ -84,39 +139,40 @@
   "https://deliveroo.ae/menu/abu-dhabi/al-bahyah/dunkin-deerfields",
   "https://deliveroo.ae/menu/abu-dhabi/mazyad-mall/dunkin-mazyad-mall"
  ],
- "Fatayr Wamahashaa Almudhish|1484": [
-  "https://deliveroo.ae/menu/abu-dhabi/khalifa-city/fatayr-wamahashaa-almudhish"
- ],
- "Finger Sushi|1174": [
-  "https://deliveroo.ae/menu/dubai/south-barsha-arjan/finger-sushi-arjan",
-  "https://deliveroo.ae/menu/dubai/silicon-oasis/finger-sushi-dso"
- ],
- "Forni Pizza|1310": [
+ "Forni Pizza|1272": [
   "https://deliveroo.ae/menu/dubai/ras-al-khor-industrial/forni-pizza-business-bay"
  ],
- "Gazebo, Abu Shagara|1531": [
-  "https://deliveroo.ae/menu/sharjah/al-bu-daniq/gazebo-sharjah",
-  "https://deliveroo.ae/menu/sharjah/al-fhehel/gazebo-university-city",
-  "https://deliveroo.ae/menu/sharjah/al-samnan/gazebo-sharjah-center-mall"
+ "French Bakery|1204": [
+  "https://deliveroo.ae/menu/dubai/al-sufouh/french-bakery-knowledge-village",
+  "https://deliveroo.ae/menu/dubai/century-mall/french-bakery-al-mamzar-dubai",
+  "https://deliveroo.ae/menu/dubai/the-greens/french-bakery-onyx"
  ],
- "Go Thai|1204": [
-  "https://deliveroo.ae/menu/dubai/al-nahda-1/go-thai-al-nahdaaa",
-  "https://deliveroo.ae/menu/dubai/dubai-business-bay/go-thai-al-wasl",
-  "https://deliveroo.ae/menu/dubai/healthcare-city/go-thai-restaurant"
+ "Fuchsia Urban Thai|1272": [
+  "https://deliveroo.ae/menu/dubai/dubai-business-bay/fuchsia-urban-thai-bay-square",
+  "https://deliveroo.ae/menu/dubai/al-sufouh/fuchsia-urban-thai"
  ],
- "Gorilla Burger|1252": [
-  "https://deliveroo.ae/menu/dubai/dubai-business-bay/gorilla-burger-business-bay",
-  "https://deliveroo.ae/menu/dubai/south-barsha-arjan/gorilla-burger-arjan",
-  "https://deliveroo.ae/menu/dubai/silicon-oasis/gorilla-burger-dso"
+ "Gazebo, Al Khalidiyah Mall|1496": [
+  "https://deliveroo.ae/menu/abu-dhabi/al-manhal/gazebo-al-khalidiya",
+  "https://deliveroo.ae/menu/abu-dhabi/al-shamkha/gazebo-makani-mall-marketplace",
+  "https://deliveroo.ae/menu/abu-dhabi/bawabat-al-sharq/gazebo-bawabat-al-sharq-mall"
  ],
- "Hadoota Masreya|1252": [
-  "https://deliveroo.ae/menu/dubai/al-safa-1/hadoota-masreya-safa",
-  "https://deliveroo.ae/menu/dubai/ibn-battuta/hadoota-masreya-restaurant-and-cafe-ibn-batutta"
+ "Gazebo, Mussaffah Industrial|1485": [
+  "https://deliveroo.ae/menu/abu-dhabi/yas-island/gazebo-yas-mall",
+  "https://deliveroo.ae/menu/abu-dhabi/dalma-mall/gazebo-dalma-mall",
+  "https://deliveroo.ae/menu/abu-dhabi/al-manhal/gazebo-al-khalidiya"
+ ],
+ "Haji Ali Juice Center|1540": [
+  "https://deliveroo.ae/menu/sharjah/al-bu-daniq/haji-ali-juice-center-sharjah"
  ],
  "Hardee's, Abu Hail|1204": [
   "https://deliveroo.ae/menu/dubai/al-warqaa/hardees-warqa-a-14822",
   "https://deliveroo.ae/menu/dubai/al-rashidiya/hardees-rashidiya-market",
   "https://deliveroo.ae/menu/dubai/al-qusais-3/hardees-quasis-14716"
+ ],
+ "Hardee's, Al Khalidiyah|1441": [
+  "https://deliveroo.ae/menu/abu-dhabi/al-manhal/hardees-abs",
+  "https://deliveroo.ae/menu/abu-dhabi/al-danah/hardees-hamdan",
+  "https://deliveroo.ae/menu/abu-dhabi/al-zahiyah/hardees-knowledge-village"
  ],
  "Hardee's, Al Majaz 1|1531": [
   "https://deliveroo.ae/menu/sharjah/al-samnan/hardees-samnan2",
@@ -138,6 +194,11 @@
   "https://deliveroo.ae/menu/abu-dhabi/shakhbout-city/hardees-khalifa-b",
   "https://deliveroo.ae/menu/abu-dhabi/khalifa-forsan/hardees-khalifa-city"
  ],
+ "Hardee's, Shahama|1498": [
+  "https://deliveroo.ae/menu/abu-dhabi/shakhbout-city/hardees-khalifa-b",
+  "https://deliveroo.ae/menu/abu-dhabi/al-manhal/hardees-abs",
+  "https://deliveroo.ae/menu/abu-dhabi/al-danah/hardees-hamdan"
+ ],
  "Hardee's, Tourist Club Area|1492": [
   "https://deliveroo.ae/menu/abu-dhabi/shakhbout-city/hardees-khalifa-b",
   "https://deliveroo.ae/menu/abu-dhabi/al-manhal/hardees-abs",
@@ -158,134 +219,92 @@
   "https://deliveroo.ae/menu/dubai/jumeirah-village-circle/hardees-uae-test-site",
   "https://deliveroo.ae/menu/dubai/knowledge-village/hardees-dm"
  ],
- "Healthy Balance Kitchen|1441": [
-  "https://deliveroo.ae/menu/abu-dhabi/al-shahama/healthy-balance-kitchen-al-shahama",
-  "https://deliveroo.ae/menu/abu-dhabi/al-etihad/healthy-balance-kitchen-al-mushrif",
-  "https://deliveroo.ae/menu/abu-dhabi/khalifa-city/healthy-balance-kitchen-khalifa"
- ],
  "Healthy Balance Kitchen|6816": [
   "https://deliveroo.ae/menu/abu-dhabi/al-shahama/healthy-balance-kitchen-al-shahama",
   "https://deliveroo.ae/menu/abu-dhabi/al-etihad/healthy-balance-kitchen-al-mushrif",
   "https://deliveroo.ae/menu/abu-dhabi/khalifa-city/healthy-balance-kitchen-khalifa"
  ],
- "High Joint|1492": [
-  "https://deliveroo.ae/menu/abu-dhabi/khalifa-forsan/high-joint-khalifa-city-ad7",
-  "https://deliveroo.ae/menu/abu-dhabi/al-nahyan/high-joint-ad6-villaggio-hotel-and-resort"
+ "House Of Tea Cafeteria|1484": [
+  "https://deliveroo.ae/menu/abu-dhabi/mohammed-bin-zayed-city/house-of-tea-cafeteria-mbz-city",
+  "https://deliveroo.ae/menu/abu-dhabi/mussafah-community/house-of-tea-cafeteria-mussafah",
+  "https://deliveroo.ae/menu/abu-dhabi/bawabat-east/house-of-tea-cafeteria-baniyas-street"
  ],
- "IL Forno Restaurant, Al Rigga|1187": [
-  "https://deliveroo.ae/menu/dubai/deira/il-forno-al-ghurair-centre",
-  "https://deliveroo.ae/menu/dubai/jbr/il-forno-antico",
-  "https://deliveroo.ae/menu/dubai/south-barsha-arjan/il-forno-antico-arjan"
+ "India Palace Restaurant, Mussafah|1485": [
+  "https://deliveroo.ae/menu/abu-dhabi/baniyas-east/india-palace-restaurant-baniyas",
+  "https://deliveroo.ae/menu/abu-dhabi/al-bahyah/india-palace-restaurant-shahama",
+  "https://deliveroo.ae/menu/abu-dhabi/mazyad-mall/india-palace-restaurant-mazyad-mall"
  ],
- "Iran Zamin|1174": [
+ "Iran Zamin|1308": [
   "https://deliveroo.ae/menu/dubai/marina/iran-zamin",
   "https://deliveroo.ae/menu/dubai/downtown-dubai-mall/iran-zamin-dubai-mall",
   "https://deliveroo.ae/menu/dubai/downtown-dubai-mall/iran-zamin-restaurant-and-cafe"
  ],
- "Iran Zamin|1252": [
-  "https://deliveroo.ae/menu/dubai/marina/iran-zamin",
-  "https://deliveroo.ae/menu/dubai/downtown-dubai-mall/iran-zamin-dubai-mall",
-  "https://deliveroo.ae/menu/dubai/downtown-dubai-mall/iran-zamin-restaurant-and-cafe"
+ "Joe`s Cafe|1252": [
+  "https://deliveroo.ae/menu/dubai/tecom/joes-bunz",
+  "https://deliveroo.ae/menu/dubai/downtown-dubai-mall/joes-cafe-uae",
+  "https://deliveroo.ae/menu/dubai/the-palm/joe-and-the-juice-palms"
  ],
- "Just Burger, Al Barsha south|1310": [
-  "https://deliveroo.ae/menu/dubai/dubai-badaa/just-burger-jumeirah",
-  "https://deliveroo.ae/menu/dubai/al-khawaneej-west/just-burger-khawaneej",
-  "https://deliveroo.ae/menu/dubai/south-barsha-arjan/just-burger-al-barsha"
+ "Jooksing|1252": [
+  "https://deliveroo.ae/menu/dubai/downtown-dubai-mall/jooksing"
  ],
  "Just Burger, MBZ|1484": [
   "https://deliveroo.ae/menu/abu-dhabi/mussafah-community/just-burger-mohammed-bin-zayed",
   "https://deliveroo.ae/menu/abu-dhabi/khalifa-city/just-burger-khalifa-city",
   "https://deliveroo.ae/menu/abu-dhabi/al-shahama/just-burger-shahamah"
  ],
- "Just Burger, Madinat Khalifa A|1498": [
-  "https://deliveroo.ae/menu/abu-dhabi/al-shahama/just-burger-shahamah",
-  "https://deliveroo.ae/menu/abu-dhabi/new-al-falah/just-burger-al-falah2",
-  "https://deliveroo.ae/menu/abu-dhabi/khalifa-city/just-burger-khalifa-city"
- ],
- "Just Burger, Shahama|6816": [
-  "https://deliveroo.ae/menu/abu-dhabi/al-shahama/just-burger-shahamah",
-  "https://deliveroo.ae/menu/abu-dhabi/new-al-falah/just-burger-al-falah2",
-  "https://deliveroo.ae/menu/abu-dhabi/al-etihad/just-burger-airport-road"
- ],
  "Just Fresh Juice, Shahama|6816": [
   "https://deliveroo.ae/menu/abu-dhabi/al-manhal/just-fresh-juice-khalidiya",
   "https://deliveroo.ae/menu/abu-dhabi/al-nahyan/just-fresh-juice-defense-road",
   "https://deliveroo.ae/menu/abu-dhabi/bawabat-east/just-fresh-juice-baniyas-east"
  ],
- "Just Manakeesh|1496": [
+ "Just Manakeesh|1492": [
+  "https://deliveroo.ae/menu/abu-dhabi/saadiyat/just-manakeesh-saadiyat-island",
   "https://deliveroo.ae/menu/abu-dhabi/al-maryah-island/just-manakeesh-al-maryah",
-  "https://deliveroo.ae/menu/abu-dhabi/abu-dhabi-gate-city/just-manakeesh-al-qana",
-  "https://deliveroo.ae/menu/abu-dhabi/saadiyat/just-manakeesh-saadiyat-island"
+  "https://deliveroo.ae/menu/abu-dhabi/abu-dhabi-gate-city/just-manakeesh-al-qana"
  ],
- "Karam Beirut|1174": [
-  "https://deliveroo.ae/menu/dubai/the-palm/karam-beirut-palm-jumeirah",
-  "https://deliveroo.ae/menu/dubai/downtown-dubai-mall/karam-beirut-dubai-mall-dt"
+ "KFC|1484": [
+  "https://deliveroo.ae/menu/abu-dhabi/mohammed-bin-zayed-city/kfc-al-mafraq-12736-marketplace",
+  "https://deliveroo.ae/menu/abu-dhabi/abu-dhabi-polytechnic/kfc-mohamed-bin-zayed-city",
+  "https://deliveroo.ae/menu/abu-dhabi/zayed-sports-city/kfc-airport-garden"
  ],
- "Koshari zamzam|1485": [
+ "KONNICHIWA RESTAURANT|1258": [
+  "https://deliveroo.ae/menu/dubai/al-wasl/konnichiwa-restaurant"
+ ],
+ "Koshari zamzam|1496": [
   "https://deliveroo.ae/menu/abu-dhabi/al-manhal/koshari-zamzam"
  ],
  "Koyami Sushi|1258": [
   "https://deliveroo.ae/menu/dubai/jlt-west/koyami-sushi-jumeirah"
  ],
- "La Brew Tabu Cafe|1204": [
-  "https://deliveroo.ae/menu/dubai/al-nahda-1/la-brew-tabu-cafe"
- ],
- "La Patrona - Authentic Mexican|1272": [
+ "La Patrona - Authentic Mexican|1308": [
+  "https://deliveroo.ae/menu/dubai/jlt-west/la-patrona-al-sufouh",
   "https://deliveroo.ae/menu/dubai/silicon-oasis/la-patrona-dso",
-  "https://deliveroo.ae/menu/dubai/motor-city/la-patrona-business-bay",
-  "https://deliveroo.ae/menu/dubai/jlt-west/la-patrona-al-sufouh"
- ],
- "La Patrona - Authentic Mexican|1492": [
-  "https://deliveroo.ae/menu/abu-dhabi/al-dhafrah/la-patrona",
-  "https://deliveroo.ae/menu/abu-dhabi/masdar-city/la-patrona-khalifa-city"
- ],
- "La Patrona - Authentic Mexican|1498": [
-  "https://deliveroo.ae/menu/abu-dhabi/al-dhafrah/la-patrona",
-  "https://deliveroo.ae/menu/abu-dhabi/masdar-city/la-patrona-khalifa-city"
- ],
- "Lebanese Restaurant & Grills|1498": [
-  "https://deliveroo.ae/menu/abu-dhabi/china-mall/lebanese-grill-musaffah"
+  "https://deliveroo.ae/menu/dubai/motor-city/la-patrona-business-bay"
  ],
  "Malak Al Tawouk|1498": [
   "https://deliveroo.ae/menu/abu-dhabi/yas-island/malak-al-tawouk-yas-island",
   "https://deliveroo.ae/menu/abu-dhabi/al-danah/malak-al-tawouk-hamdan"
  ],
- "Mamaesh|1272": [
-  "https://deliveroo.ae/menu/dubai/dubai-business-bay/mamaesh-business-bay",
-  "https://deliveroo.ae/menu/dubai/dubai-badaa/mamaesh-al-badaa",
-  "https://deliveroo.ae/menu/dubai/jlt-west/mamaesh-jlt"
+ "Manakeesh Baladna|1485": [
+  "https://deliveroo.ae/menu/abu-dhabi/mussafah-community/manakeesh-baladna-musaffah"
  ],
- "Manakish Abu Salim|1258": [
-  "https://deliveroo.ae/menu/dubai/downtown-canal/manakish-abu-salim-hessa",
-  "https://deliveroo.ae/menu/dubai/silicon-oasis/manakish-abu-salim-restaurant",
-  "https://deliveroo.ae/menu/dubai/impz/manakish-abu-salim-production-city"
- ],
- "Mandi District|1496": [
+ "Mandi District|1492": [
   "https://deliveroo.ae/menu/abu-dhabi/al-khubeirah/mandi-district-jimi"
- ],
- "Mandi Gourmet Restaurant|1272": [
-  "https://deliveroo.ae/menu/dubai/silicon-oasis/mandi-gourmet-restaurant-dubai-silicon-oasis",
-  "https://deliveroo.ae/menu/dubai/jlt/mandi-gourmet-restaurant-jlt",
-  "https://deliveroo.ae/menu/dubai/jafilia/mandi-gourmet-al-hudaiba"
  ],
  "Mandi Man|1187": [
   "https://deliveroo.ae/menu/dubai/south-barsha-arjan/mandi-man-al-barsha",
   "https://deliveroo.ae/menu/dubai/al-jaddaf/mandi-man-al-jaddaf",
   "https://deliveroo.ae/menu/dubai/jumeirah-1/mandi-man-jumeirah"
  ],
- "Mandi Man|1258": [
-  "https://deliveroo.ae/menu/dubai/jumeirah-1/mandi-man-jumeirah",
-  "https://deliveroo.ae/menu/dubai/umm-ramool/mandi-man-umm-ramool",
-  "https://deliveroo.ae/menu/dubai/south-barsha-arjan/mandi-man-al-barsha"
+ "MandiLush|1174": [
+  "https://deliveroo.ae/menu/dubai/barsha-south/mandilush-al-barsha-branch",
+  "https://deliveroo.ae/menu/dubai/al-nahda-2/mandilush-al-nahda",
+  "https://deliveroo.ae/menu/dubai/jafilia/mandilush-al-hudaiba-branch"
  ],
- "MandiLush|1531": [
-  "https://deliveroo.ae/menu/sharjah/muwailih-food/mandilush-sharjah"
- ],
- "Marhaba Mandi|1496": [
-  "https://deliveroo.ae/menu/abu-dhabi/al-manhal/marhaba-mandi-khalidiya-street"
- ],
- "Masgouf|1187": [
-  "https://deliveroo.ae/menu/dubai/jumeirah-1/masgouf-london-restaurant"
+ "McDonald's, ADNOC Khalifa City North, Masdar City|1498": [
+  "https://deliveroo.ae/menu/abu-dhabi/mazyad-mall/mcdonalds-yas-mall",
+  "https://deliveroo.ae/menu/abu-dhabi/al-reem-island/mcdonalds-al-reem-island",
+  "https://deliveroo.ae/menu/abu-dhabi/mazyad-mall/mcdonalds-mazyadmall"
  ],
  "McDonald's, Al Falah Street (Al Dafrah)|1492": [
   "https://deliveroo.ae/menu/abu-dhabi/al-reem-island/mcdonalds-al-reem-island",
@@ -307,70 +326,68 @@
   "https://deliveroo.ae/menu/dubai/jumeirah-village-circle/mcdonalds-circle-mall",
   "https://deliveroo.ae/menu/dubai/jumeirah-1/mcdonalds-jumeirahbeach"
  ],
+ "McDonald's, DeerField Mall|6816": [
+  "https://deliveroo.ae/menu/abu-dhabi/al-zahraa/mcdonalds-mushriff-mall",
+  "https://deliveroo.ae/menu/abu-dhabi/al-danah/mcdonalds-mariah-cinema",
+  "https://deliveroo.ae/menu/abu-dhabi/al-bateen/mcdonalds-al-bateen"
+ ],
+ "McDonald's, Khalidiya Mall - Food Court|1441": [
+  "https://deliveroo.ae/menu/abu-dhabi/al-zahraa/mcdonalds-mushriff-mall",
+  "https://deliveroo.ae/menu/abu-dhabi/al-danah/mcdonalds-mariah-cinema",
+  "https://deliveroo.ae/menu/abu-dhabi/al-bateen/mcdonalds-al-bateen"
+ ],
  "McDonald's, Marina Mall|1308": [
   "https://deliveroo.ae/menu/dubai/jumeirah-1/mcdonalds-jumeirahbeach",
   "https://deliveroo.ae/menu/dubai/sheikh-zayed/mcdonalds-blue-tower",
   "https://deliveroo.ae/menu/dubai/jumeirah-village-circle/mcdonalds-hessa-street"
  ],
- "McDonald's, Metro Link|1272": [
-  "https://deliveroo.ae/menu/dubai/zabeel/mcdonalds-dubai-mall-2",
-  "https://deliveroo.ae/menu/dubai/dubai-investment-park-2/mcdonalds-enoc-dip",
-  "https://deliveroo.ae/menu/dubai/dubai-creek/mcdonalds-al-qussais"
+ "McDonald's, Metro Link|1308": [
+  "https://deliveroo.ae/menu/dubai/jumeirah-1/mcdonalds-jumeirahbeach",
+  "https://deliveroo.ae/menu/dubai/sheikh-zayed/mcdonalds-blue-tower",
+  "https://deliveroo.ae/menu/dubai/jumeirah-village-circle/mcdonalds-hessa-street"
  ],
- "McDonald's, Zaabeel|1252": [
-  "https://deliveroo.ae/menu/dubai/dubai-business-bay/mcdonalds-bay-avenue",
+ "McDonald's, Zaabeel|1258": [
   "https://deliveroo.ae/menu/dubai/karama/mcdonalds-toufan",
-  "https://deliveroo.ae/menu/dubai/jumeirah-1/mcdonalds-jumeirahbeach"
+  "https://deliveroo.ae/menu/dubai/jumeirah-1/mcdonalds-jumeirahbeach",
+  "https://deliveroo.ae/menu/dubai/zabeel/mcdonalds-dubai-mall-2"
  ],
- "McDonald’s, Mohammed Bin Zayed City 2|1484": [
-  "https://deliveroo.ae/menu/abu-dhabi/masdar-city/mcdonalds-masdar-city",
-  "https://deliveroo.ae/menu/abu-dhabi/shakhbout-city/mcdonalds-adnoc-khalifa-city-b",
-  "https://deliveroo.ae/menu/abu-dhabi/al-safeer/mcdonalds-adnoc-khalifa-city"
+ "Momo Bros|1204": [
+  "https://deliveroo.ae/menu/dubai/al-qusais/momo-bros-al-nahda",
+  "https://deliveroo.ae/menu/dubai/al-barsha-1/momo-bros-al-barsha",
+  "https://deliveroo.ae/menu/dubai/mirdif/momo-bros-mirdif"
  ],
- "Mumbaikars, Oud Metha|1187": [
-  "https://deliveroo.ae/menu/dubai/healthcare-city/mumbaikars-restaurant",
-  "https://deliveroo.ae/menu/dubai/studio-city/mumbaikars-studio-city"
+ "Mordi|1252": [
+  "https://deliveroo.ae/menu/dubai/dubai-business-bay/mordi"
  ],
- "Najd Palace|1485": [
-  "https://deliveroo.ae/menu/abu-dhabi/khalifa-park/najd-palace-restaurants-mushif",
-  "https://deliveroo.ae/menu/abu-dhabi/esnaad/najd-palace-restaurants-musafah",
-  "https://deliveroo.ae/menu/abu-dhabi/al-dhafrah/najd-palace-restaurants-falah"
- ],
- "Nazira Kitchen|1492": [
-  "https://deliveroo.ae/menu/abu-dhabi/al-reem-island/nazira-kitchen-al-reem",
-  "https://deliveroo.ae/menu/abu-dhabi/al-zahraa/nazira-kitchen",
-  "https://deliveroo.ae/menu/abu-dhabi/al-zahraa/nazira-kitchen-marketplace"
- ],
- "Next Door Kitchen|1204": [
-  "https://deliveroo.ae/menu/dubai/mirdif/next-door-street",
-  "https://deliveroo.ae/menu/dubai/dubai-island-district/next-door-kitchen"
+ "NASH Hot Chicken|1258": [
+  "https://deliveroo.ae/menu/dubai/jumeirah-3/nash-hot-chicken",
+  "https://deliveroo.ae/menu/dubai/jlt-west/nash-hot-chicken-jlt",
+  "https://deliveroo.ae/menu/dubai/al-khawaneej-west/nash-hot-chicken-restaurant"
  ],
  "OAX Cafe|1308": [
   "https://deliveroo.ae/menu/dubai/jumeirah-village-circle/oax-cafe"
+ ],
+ "Oakberry Acai|1174": [
+  "https://deliveroo.ae/menu/dubai/outlet-mall/oakberry-acai-al-ruwayyah",
+  "https://deliveroo.ae/menu/dubai/nad-al-sheba-2/oakberry-acai-avenue-mall",
+  "https://deliveroo.ae/menu/dubai/al-khawaneej-east/oakberry-acai-al-khawaneej"
  ],
  "Operation Falafel, Al Danah|1492": [
   "https://deliveroo.ae/menu/abu-dhabi/mussafah-community/operation-falafel-mussafah",
   "https://deliveroo.ae/menu/abu-dhabi/al-dhafrah/operation-falafel-al-nahyan",
   "https://deliveroo.ae/menu/abu-dhabi/al-safeer/operation-falafel-khalifa-city-ad7"
  ],
- "Operation Falafel, Downtown Burj Khalifa|1252": [
+ "Operation Falafel, Dubai Media City|1308": [
   "https://deliveroo.ae/menu/dubai/downtown-canal/operation-falafel-2",
   "https://deliveroo.ae/menu/dubai/jbr/operation-falafel-jbr",
   "https://deliveroo.ae/menu/dubai/impz/operation-falafel-sc"
  ],
- "Operation Falafel, Jumeirah Beach Residence|1308": [
-  "https://deliveroo.ae/menu/dubai/downtown-canal/operation-falafel-2",
-  "https://deliveroo.ae/menu/dubai/jbr/operation-falafel-jbr",
-  "https://deliveroo.ae/menu/dubai/impz/operation-falafel-sc"
+ "Operation Falafel, Mussafah, Mohammed Bin Zayed City, Shuwaikh|1485": [
+  "https://deliveroo.ae/menu/abu-dhabi/mussafah-community/operation-falafel-mussafah",
+  "https://deliveroo.ae/menu/abu-dhabi/al-dhafrah/operation-falafel-al-nahyan",
+  "https://deliveroo.ae/menu/abu-dhabi/al-safeer/operation-falafel-khalifa-city-ad7"
  ],
- "PASTA VITO|1496": [
-  "https://deliveroo.ae/menu/abu-dhabi/al-safeer/pasta-vito-khalifa-city",
-  "https://deliveroo.ae/menu/abu-dhabi/al-nahyan/pasta-vito-abu-dhabi"
- ],
- "PEEPS|1258": [
-  "https://deliveroo.ae/menu/dubai/al-barsha-1/peeps-barsha"
- ],
- "PINOY ZONE RESTAURANT|1441": [
+ "PINOY ZONE RESTAURANT|1496": [
   "https://deliveroo.ae/menu/abu-dhabi/al-zahiyah/pinoy-zone-restaurant",
   "https://deliveroo.ae/menu/abu-dhabi/al-danah/pinoy-zone-restaurant-hamdan-street",
   "https://deliveroo.ae/menu/abu-dhabi/al-danah/pinoy-zone-restaurant-electra-street"
@@ -380,22 +397,41 @@
   "https://deliveroo.ae/menu/abu-dhabi/baniyas-east/papa-johns-pizza-sarab-mall",
   "https://deliveroo.ae/menu/abu-dhabi/al-reem-island/papa-johns-pizza-reem-mall"
  ],
- "Paratha King, Jumeirah Lakes Tower|1308": [
-  "https://deliveroo.ae/menu/dubai/jlt/paratha-king-jlt",
-  "https://deliveroo.ae/menu/dubai/downtown-canal/paratha-king-business-bay"
- ],
- "Pars Iranian Restaurant|1252": [
-  "https://deliveroo.ae/menu/dubai/jafilia/pars-iranian-restaurant",
-  "https://deliveroo.ae/menu/dubai/century-mall/pars-iranian-restaurant-al-mamzar"
- ],
- "Pepe's Piri Piri|1187": [
-  "https://deliveroo.ae/menu/dubai/motor-city/pepes-piri-piri-motor-city",
-  "https://deliveroo.ae/menu/dubai/city-walk/pepes-piri-piri-city-walk"
+ "Pars Palace|1308": [
+  "https://deliveroo.ae/menu/dubai/south-barsha-arjan/pars-palace-al-barsha-south"
  ],
  "Pickl|1308": [
   "https://deliveroo.ae/menu/dubai/jlt/pickl",
   "https://deliveroo.ae/menu/dubai/jbr/pickl-jbr",
   "https://deliveroo.ae/menu/dubai/city-walk/pickl-dt"
+ ],
+ "Pickl|1492": [
+  "https://deliveroo.ae/menu/abu-dhabi/al-danah/pickl-wtc",
+  "https://deliveroo.ae/menu/abu-dhabi/khalifa-city/pickl-khalifa-city"
+ ],
+ "Pinsa Romana|1498": [
+  "https://deliveroo.ae/menu/abu-dhabi/masdar-city/pinsa-romana-khalifa-city-a",
+  "https://deliveroo.ae/menu/abu-dhabi/al-dhafrah/pinsa-romana-al-dhafra"
+ ],
+ "Pizza Hut|1174": [
+  "https://deliveroo.ae/menu/dubai/al-barsha-1/pizza-hut-dbrs",
+  "https://deliveroo.ae/menu/dubai/al-barsha-3/pizza-hut-al-barsha-mall",
+  "https://deliveroo.ae/menu/dubai/al-rashidiya/pizza-hut-rashidiya"
+ ],
+ "Pizza Hut|1204": [
+  "https://deliveroo.ae/menu/dubai/al-nahda-2/pizza-hut-al-nahda",
+  "https://deliveroo.ae/menu/dubai/al-rashidiya/pizza-hut-rashidiya",
+  "https://deliveroo.ae/menu/dubai/al-barsha-1/pizza-hut-dbrs"
+ ],
+ "Pizza Hut|1258": [
+  "https://deliveroo.ae/menu/dubai/umm-suqeim-1/pizza-hut-ums",
+  "https://deliveroo.ae/menu/dubai/the-meadows/pizza-hut-eh",
+  "https://deliveroo.ae/menu/dubai/muhaisnah-4/pizza-hut-muhaisnah"
+ ],
+ "Pizza Hut|1272": [
+  "https://deliveroo.ae/menu/dubai/marina/pizza-hut-dubai-marina",
+  "https://deliveroo.ae/menu/dubai/dubai-town-square/pizza-hut-nashama",
+  "https://deliveroo.ae/menu/dubai/dubai-business-bay/pizza-hut-dt"
  ],
  "Pizza Hut|1310": [
   "https://deliveroo.ae/menu/dubai/jumeirah-village-circle/pizza-hut-uae-test-site",
@@ -407,41 +443,74 @@
   "https://deliveroo.ae/menu/abu-dhabi/al-khubeirah/pizza-hut-abs",
   "https://deliveroo.ae/menu/abu-dhabi/new-al-falah/pizza-hut-falah-city"
  ],
+ "Pizza Hut|1485": [
+  "https://deliveroo.ae/menu/abu-dhabi/mussafah-community/pizza-hut-mosafah-shaabya",
+  "https://deliveroo.ae/menu/abu-dhabi/mussafah-industrial/pizza-hut-mussafah-industrial-area",
+  "https://deliveroo.ae/menu/abu-dhabi/bawabat-east/pizza-hut-baniyas"
+ ],
  "Pizza Hut|1492": [
   "https://deliveroo.ae/menu/abu-dhabi/al-reem-island/pizza-hut-adnoc-al-reem",
   "https://deliveroo.ae/menu/abu-dhabi/yas-island/pizza-hut-west-yas",
   "https://deliveroo.ae/menu/abu-dhabi/al-maryah-island/pizza-hut-galleria-al-maryah-16986"
  ],
- "PrepMeal - Healthy & Diet Food|1258": [
-  "https://deliveroo.ae/menu/dubai/dubai-satwa/prepmeal-healthy-and-diet-food-satwa"
+ "Pizza Hut|1496": [
+  "https://deliveroo.ae/menu/abu-dhabi/al-zahiyah/pizza-hut-abn",
+  "https://deliveroo.ae/menu/abu-dhabi/al-khubeirah/pizza-hut-abs",
+  "https://deliveroo.ae/menu/abu-dhabi/new-al-falah/pizza-hut-falah-city"
  ],
- "Pro Healthy|1187": [
-  "https://deliveroo.ae/menu/dubai/dubai-gemplex/pro-healthy"
+ "Qazan Plov|1308": [
+  "https://deliveroo.ae/menu/dubai/marina-west/qazan-plov-restaurant"
  ],
- "Rosto Restaurant|1258": [
-  "https://deliveroo.ae/menu/dubai/al-warqaa/rosto-restaurant"
+ "River Chocolate|1204": [
+  "https://deliveroo.ae/menu/dubai/century-mall/river-chocolate"
  ],
- "Saif Restaurant|1187": [
-  "https://deliveroo.ae/menu/dubai/deira/saif-al-saafi-restaurant",
-  "https://deliveroo.ae/menu/dubai/dubai-creek/saif-al-madeena-kitchen-naif",
-  "https://deliveroo.ae/menu/dubai/al-barsha-1/saif-al-bukhari-street-food"
+ "SALT|1258": [
+  "https://deliveroo.ae/menu/dubai/downtown-dubai-mall/salt-dubai-mall",
+  "https://deliveroo.ae/menu/dubai/festival-city/salt-dfc",
+  "https://deliveroo.ae/menu/dubai/umm-suqeim-1/salt-kite-beach"
  ],
- "Salatoush - Let`Tuce Dress It Up|1496": [
+ "SHAWARMARY|1174": [
+  "https://deliveroo.ae/menu/dubai/al-barsha-1/shawarmary-al-barsha",
+  "https://deliveroo.ae/menu/dubai/deira/shawarmary-al-ghurair-center",
+  "https://deliveroo.ae/menu/dubai/jumeirah-village-circle/shawarmary-jvc"
+ ],
+ "Saheb Shawerma|1485": [
+  "https://deliveroo.ae/menu/abu-dhabi/mazyad-mall/saheb-shawerma-mbz",
+  "https://deliveroo.ae/menu/abu-dhabi/shakhbout-city/saheb-shawerma-al-shawamekh",
+  "https://deliveroo.ae/menu/abu-dhabi/khalifa-forsan/saheb-shawerma-khalifa-city"
+ ],
+ "Salatoush - Let`Tuce Dress It Up|1441": [
   "https://deliveroo.ae/menu/abu-dhabi/al-reem-island/salatoush-al-reem"
  ],
- "Saudi Kitchen|1441": [
+ "Saudi Kitchen|1484": [
   "https://deliveroo.ae/menu/abu-dhabi/al-musalla/saudi-mandi-al-karamah"
  ],
  "Shabka Wa Farog|6816": [
   "https://deliveroo.ae/menu/abu-dhabi/al-shahama/shabka-wa-farog"
  ],
- "Shamiat Restaurant|1187": [
-  "https://deliveroo.ae/menu/dubai/sheikh-zayed/shamiat-restaurant"
+ "Shake Shack, Yas Island|1498": [
+  "https://deliveroo.ae/menu/abu-dhabi/yas-island/shake-shack-yas-mall",
+  "https://deliveroo.ae/menu/abu-dhabi/al-maryah-island/shake-shack-galleria-mall",
+  "https://deliveroo.ae/menu/abu-dhabi/dalma-mall/shake-shack-dalma-mall"
  ],
- "Shawarma Mama|1252": [
+ "Shashlik Uz Kebab|1308": [
+  "https://deliveroo.ae/menu/dubai/motor-city/shashlik-uz-kebab",
+  "https://deliveroo.ae/menu/dubai/marina/shashlik-uz-kebab-dubai-marina"
+ ],
+ "Shawarma Mama|1187": [
   "https://deliveroo.ae/menu/dubai/silicon-oasis/shawarma-mama-dso"
  ],
- "Shawarma Street, Al Khalidiyah|1441": [
+ "Shawarma Street, Al Khalidiyah|1496": [
+  "https://deliveroo.ae/menu/abu-dhabi/al-manhal/shawarma-street-khalidiyah",
+  "https://deliveroo.ae/menu/abu-dhabi/al-zahraa/shawarma-street-al-muroor",
+  "https://deliveroo.ae/menu/abu-dhabi/al-danah/shawarma-street-al-danah"
+ ],
+ "Shawarma Street, Salam Street, Tourist Club Area (Al Zahiya)|1441": [
+  "https://deliveroo.ae/menu/abu-dhabi/al-manhal/shawarma-street-khalidiyah",
+  "https://deliveroo.ae/menu/abu-dhabi/al-zahraa/shawarma-street-al-muroor",
+  "https://deliveroo.ae/menu/abu-dhabi/al-danah/shawarma-street-al-danah"
+ ],
+ "Shawarma Street|1498": [
   "https://deliveroo.ae/menu/abu-dhabi/al-manhal/shawarma-street-khalidiyah",
   "https://deliveroo.ae/menu/abu-dhabi/al-zahraa/shawarma-street-al-muroor",
   "https://deliveroo.ae/menu/abu-dhabi/al-danah/shawarma-street-al-danah"
@@ -450,82 +519,63 @@
   "https://deliveroo.ae/menu/dubai/dubai-town-square/slate-street",
   "https://deliveroo.ae/menu/dubai/dubai-town-square/slate-kitchen-and-cafe"
  ],
- "Starbucks, Deerfields Mall|6816": [
-  "https://deliveroo.ae/menu/abu-dhabi/al-nahyan/starbucks-mamoura",
-  "https://deliveroo.ae/menu/abu-dhabi/new-al-falah/starbucks-al-falah",
-  "https://deliveroo.ae/menu/abu-dhabi/bawabat-al-sharq/starbucks-bas-mall"
+ "Slate Kitchen & Cafe|1310": [
+  "https://deliveroo.ae/menu/dubai/dubai-town-square/slate-street",
+  "https://deliveroo.ae/menu/dubai/dubai-town-square/slate-kitchen-and-cafe"
  ],
- "Starbucks, The Palace Cafe|1252": [
-  "https://deliveroo.ae/menu/dubai/dubai-business-bay/starbucks-bay-avenue-business-bay",
-  "https://deliveroo.ae/menu/dubai/marina/starbucks-sunrise-bay",
-  "https://deliveroo.ae/menu/dubai/downtown-canal/starbucks-bay-square"
+ "Subway, Yas North, Yas Island|1498": [
+  "https://deliveroo.ae/menu/abu-dhabi/marina-village/subway-marina-mall"
  ],
- "Sushi Art, DMC|1272": [
-  "https://deliveroo.ae/menu/dubai/jbr/sushi-art-jbr",
-  "https://deliveroo.ae/menu/dubai/difc/sushi-art-difc"
- ],
- "Sushi King|1310": [
-  "https://deliveroo.ae/menu/dubai/jumeirah-village-circle/sushi-king-jvc",
-  "https://deliveroo.ae/menu/dubai/marina/sushi-king-dubai-marina",
-  "https://deliveroo.ae/menu/dubai/dubai-business-bay/sushi-king-business-bay"
+ "Sushi By Ocean Basket|1272": [
+  "https://deliveroo.ae/menu/dubai/ibn-battuta/sushi-by-ocean-basket-ibn-battuta"
  ],
  "SushiDo|1496": [
   "https://deliveroo.ae/menu/abu-dhabi/al-safeer/sushido-khalifa-city-ad7",
   "https://deliveroo.ae/menu/abu-dhabi/al-nahyan/sushido-al-jazira-ad4",
   "https://deliveroo.ae/menu/abu-dhabi/al-reem-island/sushido-uae-reem-island-kitchen-park"
  ],
- "TIKKA TANOOR|1258": [
-  "https://deliveroo.ae/menu/dubai/south-barsha-arjan/tikka-tanoor-barshan",
+ "THE KEBAB STREET|1187": [
+  "https://deliveroo.ae/menu/dubai/healthcare-city/kebab-street-soufouh"
+ ],
+ "TIKKA TANOOR|1187": [
   "https://deliveroo.ae/menu/dubai/jumeirah-3/tikka-tanoor-al-jumeirah",
-  "https://deliveroo.ae/menu/dubai/al-khawaneej-west/tikka-tanoor-al-khawaneej"
+  "https://deliveroo.ae/menu/dubai/al-khawaneej-west/tikka-tanoor-al-khawaneej",
+  "https://deliveroo.ae/menu/dubai/south-barsha-arjan/tikka-tanoor-barshan"
  ],
- "Tabkhet Mama|1187": [
-  "https://deliveroo.ae/menu/dubai/umm-suqeim-3/tabkhet-mama-al-sufouh",
-  "https://deliveroo.ae/menu/dubai/mirdif/tabkhet-mama-mirdif",
-  "https://deliveroo.ae/menu/dubai/downtown-dubai-mall/tabkhet-mama-downtown"
+ "Take Biryanii|6816": [
+  "https://deliveroo.ae/menu/abu-dhabi/al-shahama/take-biryanii"
  ],
- "Taqado Mexican Kitchen - Burritos & Bowls, Marina 3, Dubai Marina|1308": [
-  "https://deliveroo.ae/menu/dubai/jumeirah-village-circle/taqado-mexican-kitchen-burritos-and-bowls-chin-chin-jvc",
-  "https://deliveroo.ae/menu/dubai/deira/taqado-mexican-kitchen0",
-  "https://deliveroo.ae/menu/dubai/tecom/taqado-mexican-kitchen-tecom"
- ],
- "Texas Brisket and Burger|1485": [
+ "Texas Brisket and Burger|1492": [
   "https://deliveroo.ae/menu/abu-dhabi/mussafah-community/texas-brisket-and-burger-mbz",
   "https://deliveroo.ae/menu/abu-dhabi/new-al-falah/texas-brisket-and-burger-al-falah",
   "https://deliveroo.ae/menu/abu-dhabi/khalifa-city/texas-brisket-and-burger-khalifa-city"
  ],
- "Turk Ruya|1252": [
-  "https://deliveroo.ae/menu/dubai/dubai-canal-walk/turk-ruya-business-bay"
+ "Texas Brisket and Burger|6816": [
+  "https://deliveroo.ae/menu/abu-dhabi/new-al-falah/texas-brisket-and-burger-al-falah",
+  "https://deliveroo.ae/menu/abu-dhabi/al-shahama/texas-brisket-and-burger-al-shahama",
+  "https://deliveroo.ae/menu/abu-dhabi/al-etihad/texas-brisket-and-burger-al-mushrif"
  ],
- "Turkish Village Restaurant|1258": [
-  "https://deliveroo.ae/menu/dubai/jumeirah-1/turkish-village-restaurant-cafe-jumeirah",
-  "https://deliveroo.ae/menu/dubai/festival-city/turkish-village-restaurant-festival-city"
+ "Tikka Tonight|1484": [
+  "https://deliveroo.ae/menu/abu-dhabi/al-danah/tikka-tonight-madinat-zayed",
+  "https://deliveroo.ae/menu/abu-dhabi/mussafah-industrial/tikka-tonight-restaurant"
  ],
- "Umbe By Antonia|1308": [
-  "https://deliveroo.ae/menu/dubai/al-barsha-1/umbe-by-antonia"
+ "Treat Me Box|1252": [
+  "https://deliveroo.ae/menu/dubai/al-quoz-2/treat-me-box-al-quoz"
  ],
- "Uncle Shawerma|1496": [
-  "https://deliveroo.ae/menu/abu-dhabi/al-zahraa/uncle-shawerma-muroor",
-  "https://deliveroo.ae/menu/abu-dhabi/khalifa-city/uncle-shawerma-khalifa-city"
+ "TrinJam - Jamaican & Trinidadian Food|1272": [
+  "https://deliveroo.ae/menu/dubai/marina-west/trinjam-fusion-cafe-and-restaurant"
+ ],
+ "Vietnamese Pho Restaurant|1498": [
+  "https://deliveroo.ae/menu/abu-dhabi/al-reem-island/vietnamese-pho",
+  "https://deliveroo.ae/menu/abu-dhabi/al-reem-island/vietnamese-pho-al-reem-island",
+  "https://deliveroo.ae/menu/abu-dhabi/masdar-city/vietnamese-pho-khalifa-city"
+ ],
+ "Wazwan Restaurant|1441": [
+  "https://deliveroo.ae/menu/abu-dhabi/al-danah/wazwan-abn"
  ],
  "Wheel 35|1531": [
   "https://deliveroo.ae/menu/sharjah/al-jurainah-park/wheel-35-o6-mall",
   "https://deliveroo.ae/menu/sharjah/sharjah-industrial-1/wheel-35-city-center-sharjah"
- ],
- "WingStop|1531": [
-  "https://deliveroo.ae/menu/sharjah/al-shahba/wingstop-sharjah",
-  "https://deliveroo.ae/menu/sharjah/al-khan-lagoon/wingstop-style-tower-sharjah"
- ],
- "Wise Spice|1252": [
-  "https://deliveroo.ae/menu/dubai/mirdif/wise-spice-by-right-bite-mirdiff",
-  "https://deliveroo.ae/menu/dubai/silicon-oasis/wise-spice-by-right-bite-healthy-indian-silicon-oasis"
- ],
- "Wok To Go|1498": [
-  "https://deliveroo.ae/menu/abu-dhabi/yas-island/wok-to-go-yas-mall"
- ],
- "Z Bosnian Express|1308": [
-  "https://deliveroo.ae/menu/dubai/al-barsha-1/z-bosnian-express",
-  "https://deliveroo.ae/menu/dubai/dubai-business-bay/z-bosnian-express-business-bay"
  ],
  "ZARAFSHON RESTAURANT|1308": [
   "https://deliveroo.ae/menu/dubai/dubai-gemplex/zarafshon-restaurant"
