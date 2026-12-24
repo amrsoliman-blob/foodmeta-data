@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-24T02:22:56+00:00",
-  "meals": 3237,
-  "restaurants": 217,
+  "updatedAt": "2026-12-24T10:04:46+00:00",
+  "meals": 3199,
+  "restaurants": 218,
   "areas": [
     "Dubai: downtown-burj-khalifa",
     "Dubai: jumeirah-lakes-towers-jlt",
@@ -22,16 +22,18 @@
     "Sharjah: al-nahda"
   ],
   "cities": {
-    "Dubai": 1482,
-    "Abu Dhabi": 1335,
-    "Sharjah": 420
+    "Dubai": 1510,
+    "Abu Dhabi": 1352,
+    "Sharjah": 337
   },
   "providers": {
-    "TALABAT": 3237,
+    "TALABAT": 3199,
     "KEETA": 0
   },
-  "errors": [],
-  "deliverooMatches": 136,
-  "discountedMeals": 1358,
+  "errors": [
+    "https://www.talabat.com/uae/restaurant/641003/al-maya-supermarket-al-nahda-1?aid=1204: HTTP 403"
+  ],
+  "deliverooMatches": 126,
+  "discountedMeals": 1160,
   "restaurantsWithOffers": 0
 }
