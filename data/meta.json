@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-25T10:12:04+00:00",
-  "meals": 3208,
-  "restaurants": 226,
+  "updatedAt": "2026-12-25T17:36:36+00:00",
+  "meals": 3225,
+  "restaurants": 224,
   "areas": [
     "Dubai: downtown-burj-khalifa",
     "Dubai: jumeirah-lakes-towers-jlt",
@@ -22,16 +22,18 @@
     "Sharjah: al-nahda"
   ],
   "cities": {
-    "Dubai": 1487,
-    "Abu Dhabi": 1391,
-    "Sharjah": 330
+    "Dubai": 1458,
+    "Abu Dhabi": 1412,
+    "Sharjah": 355
   },
   "providers": {
-    "TALABAT": 3208,
+    "TALABAT": 3225,
     "KEETA": 0
   },
-  "errors": [],
-  "deliverooMatches": 130,
-  "discountedMeals": 1238,
+  "errors": [
+    "https://www.talabat.com/uae/restaurant/682718/choithrams-al-khalidiyah?aid=1441: HTTP 403"
+  ],
+  "deliverooMatches": 131,
+  "discountedMeals": 1183,
   "restaurantsWithOffers": 0
 }
