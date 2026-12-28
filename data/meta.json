@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-27T23:40:36+00:00",
-  "meals": 3081,
-  "restaurants": 211,
+  "updatedAt": "2026-12-28T05:57:16+00:00",
+  "meals": 3200,
+  "restaurants": 216,
   "areas": [
     "Dubai: downtown-burj-khalifa",
     "Dubai: jumeirah-lakes-towers-jlt",
@@ -22,16 +22,16 @@
     "Sharjah: al-nahda"
   ],
   "cities": {
-    "Dubai": 1500,
-    "Abu Dhabi": 1204,
-    "Sharjah": 377
+    "Dubai": 1462,
+    "Abu Dhabi": 1318,
+    "Sharjah": 420
   },
   "providers": {
-    "TALABAT": 3081,
+    "TALABAT": 3200,
     "KEETA": 0
   },
   "errors": [],
-  "deliverooMatches": 137,
-  "discountedMeals": 1471,
+  "deliverooMatches": 130,
+  "discountedMeals": 958,
   "restaurantsWithOffers": 0
 }
