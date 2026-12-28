@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-28T05:57:16+00:00",
-  "meals": 3200,
-  "restaurants": 216,
+  "updatedAt": "2026-12-28T16:15:29+00:00",
+  "meals": 2967,
+  "restaurants": 215,
   "areas": [
     "Dubai: downtown-burj-khalifa",
     "Dubai: jumeirah-lakes-towers-jlt",
@@ -22,16 +22,18 @@
     "Sharjah: al-nahda"
   ],
   "cities": {
-    "Dubai": 1462,
-    "Abu Dhabi": 1318,
-    "Sharjah": 420
+    "Dubai": 1388,
+    "Abu Dhabi": 1283,
+    "Sharjah": 296
   },
   "providers": {
-    "TALABAT": 3200,
+    "TALABAT": 2967,
     "KEETA": 0
   },
-  "errors": [],
-  "deliverooMatches": 130,
-  "discountedMeals": 958,
+  "errors": [
+    "https://www.talabat.com/uae/restaurant/682349/island-mini-mart?aid=1308: HTTP 403"
+  ],
+  "deliverooMatches": 122,
+  "discountedMeals": 1033,
   "restaurantsWithOffers": 0
 }
