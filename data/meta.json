@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T03:25:51+00:00",
-  "meals": 2208,
-  "restaurants": 165,
+  "updatedAt": "2026-12-30T11:44:08+00:00",
+  "meals": 2418,
+  "restaurants": 172,
   "areas": [
     "Dubai: downtown-burj-khalifa",
     "Dubai: jumeirah-lakes-towers-jlt",
@@ -22,22 +22,18 @@
     "Sharjah: al-nahda"
   ],
   "cities": {
-    "Dubai": 993,
-    "Abu Dhabi": 930,
+    "Dubai": 994,
+    "Abu Dhabi": 1139,
     "Sharjah": 285
   },
   "providers": {
-    "TALABAT": 2208,
+    "TALABAT": 2418,
     "KEETA": 0
   },
   "errors": [
-    "https://www.talabat.com/uae/restaurant/685224/nasreen-mart-shahama?aid=6816: HTTP 403",
-    "https://www.talabat.com/uae/restaurant/1125915/swift-cart-baqala-al-bahya?aid=6816: HTTP 403",
-    "https://www.talabat.com/uae/restaurant/641005/al-maya-supermarket-al-falah-city-2115?aid=1498: HTTP 403",
-    "https://www.talabat.com/uae/restaurant/667122/leen-express-yas-island?aid=1498: HTTP 403",
-    "https://www.talabat.com/uae/restaurant/697118/al-khazna-star-grocery-mohammed-bin-zayed-city?aid=1485: HTTP 403"
+    "https://www.talabat.com/uae/restaurant/641003/al-maya-supermarket-al-nahda-1?aid=1204: HTTP 403"
   ],
-  "deliverooMatches": 92,
-  "discountedMeals": 609,
+  "deliverooMatches": 105,
+  "discountedMeals": 737,
   "restaurantsWithOffers": 0
 }
