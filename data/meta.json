@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-01T12:32:26+00:00",
-  "meals": 3033,
-  "restaurants": 212,
+  "updatedAt": "2027-01-01T20:47:11+00:00",
+  "meals": 2721,
+  "restaurants": 200,
   "areas": [
     "Dubai: downtown-burj-khalifa",
     "Dubai: jumeirah-lakes-towers-jlt",
@@ -22,19 +22,20 @@
     "Sharjah: al-nahda"
   ],
   "cities": {
-    "Dubai": 1369,
-    "Abu Dhabi": 1355,
-    "Sharjah": 309
+    "Dubai": 1336,
+    "Abu Dhabi": 1085,
+    "Sharjah": 300
   },
   "providers": {
-    "TALABAT": 3033,
+    "TALABAT": 2721,
     "KEETA": 0
   },
   "errors": [
-    "https://www.talabat.com/uae/restaurant/680648/fresh-mart-by-macro-al-barsha?aid=1174: HTTP 403",
-    "https://www.talabat.com/uae/restaurant/800030/hopinz-supermarket-al-barsha-1?aid=1174: HTTP 403"
+    "https://www.talabat.com/uae/restaurant/751823/value-basket-supermarket-dubai-studio-city?aid=1310: HTTP 403",
+    "https://www.talabat.com/uae/restaurant/673757/talabat-mart-al-bahya-ad?aid=6816: HTTP 403",
+    "https://www.talabat.com/uae/restaurant/667122/leen-express-yas-island?aid=1498: HTTP 403"
   ],
-  "deliverooMatches": 133,
-  "discountedMeals": 1006,
+  "deliverooMatches": 124,
+  "discountedMeals": 917,
   "restaurantsWithOffers": 0
 }
