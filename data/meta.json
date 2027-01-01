@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T22:36:07+00:00",
-  "meals": 3347,
-  "restaurants": 229,
+  "updatedAt": "2027-01-01T12:32:26+00:00",
+  "meals": 3033,
+  "restaurants": 212,
   "areas": [
     "Dubai: downtown-burj-khalifa",
     "Dubai: jumeirah-lakes-towers-jlt",
@@ -22,16 +22,19 @@
     "Sharjah: al-nahda"
   ],
   "cities": {
-    "Dubai": 1584,
-    "Abu Dhabi": 1373,
-    "Sharjah": 390
+    "Dubai": 1369,
+    "Abu Dhabi": 1355,
+    "Sharjah": 309
   },
   "providers": {
-    "TALABAT": 3347,
+    "TALABAT": 3033,
     "KEETA": 0
   },
-  "errors": [],
-  "deliverooMatches": 161,
-  "discountedMeals": 1437,
+  "errors": [
+    "https://www.talabat.com/uae/restaurant/680648/fresh-mart-by-macro-al-barsha?aid=1174: HTTP 403",
+    "https://www.talabat.com/uae/restaurant/800030/hopinz-supermarket-al-barsha-1?aid=1174: HTTP 403"
+  ],
+  "deliverooMatches": 133,
+  "discountedMeals": 1006,
   "restaurantsWithOffers": 0
 }
