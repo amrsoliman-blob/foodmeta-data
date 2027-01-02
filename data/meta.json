@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-02T01:54:38+00:00",
-  "meals": 2604,
-  "restaurants": 180,
+  "updatedAt": "2027-01-02T08:59:05+00:00",
+  "meals": 2985,
+  "restaurants": 204,
   "areas": [
     "Dubai: downtown-burj-khalifa",
     "Dubai: jumeirah-lakes-towers-jlt",
@@ -22,18 +22,16 @@
     "Sharjah: al-nahda"
   ],
   "cities": {
-    "Dubai": 1132,
-    "Abu Dhabi": 1140,
-    "Sharjah": 332
+    "Dubai": 1387,
+    "Abu Dhabi": 1230,
+    "Sharjah": 368
   },
   "providers": {
-    "TALABAT": 2604,
+    "TALABAT": 2985,
     "KEETA": 0
   },
-  "errors": [
-    "https://www.talabat.com/uae/restaurant/757050/fly-mart-supermarket-jumeirah-beach-residence-jbr?aid=1310: HTTP 403"
-  ],
-  "deliverooMatches": 111,
-  "discountedMeals": 1022,
+  "errors": [],
+  "deliverooMatches": 107,
+  "discountedMeals": 1043,
   "restaurantsWithOffers": 0
 }
