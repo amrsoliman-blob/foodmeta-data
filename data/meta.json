@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-02T08:59:05+00:00",
-  "meals": 2985,
-  "restaurants": 204,
+  "updatedAt": "2027-01-02T16:07:46+00:00",
+  "meals": 3083,
+  "restaurants": 216,
   "areas": [
     "Dubai: downtown-burj-khalifa",
     "Dubai: jumeirah-lakes-towers-jlt",
@@ -22,16 +22,18 @@
     "Sharjah: al-nahda"
   ],
   "cities": {
-    "Dubai": 1387,
-    "Abu Dhabi": 1230,
-    "Sharjah": 368
+    "Dubai": 1457,
+    "Abu Dhabi": 1260,
+    "Sharjah": 366
   },
   "providers": {
-    "TALABAT": 2985,
+    "TALABAT": 3083,
     "KEETA": 0
   },
-  "errors": [],
-  "deliverooMatches": 107,
-  "discountedMeals": 1043,
+  "errors": [
+    "https://www.talabat.com/uae/restaurant/661756/little-star-supermarket-mohammed-bin-zayed-city?aid=1484: HTTP 403"
+  ],
+  "deliverooMatches": 126,
+  "discountedMeals": 1226,
   "restaurantsWithOffers": 0
 }
